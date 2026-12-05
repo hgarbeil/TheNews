@@ -1,0 +1,25 @@
+.item-card{
+    background-color: blanchedalmond ;
+    color: darkcyan;
+    padding: 0.8rem ;
+    border-radius: 5px ;
+    border-style: solid ;
+    box-shadow: 0px 4px 8px black;
+
+}
+
+.item-card a {
+    color: #388 ;
+    font-size: 1.2rem ;
+    
+   
+
+}
+
+.item-card .feeditem-date {
+    text-align: left ;
+    position: relative ;
+    left: 15px ;
+    margin-top : .5rem ;
+    color: black ;
+}

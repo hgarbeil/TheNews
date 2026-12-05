@@ -1,0 +1,50 @@
+[ 
+  {
+    "id": 1,
+    "name": "BBC News — World",
+    "description": "International headlines, features, and analysis from BBC News.",
+    "rss_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+    "id": 7,
+    "name": "CBC News — Top Stories",
+    "description": "Top stories from Canada’s public broadcaster, including international coverage.",
+    "rss_url": "https://www.cbc.ca/webfeed/rss/rss-topstories"
+  },
+  {
+    "id": 3,
+    "name": "Al Jazeera English",
+    "description": "International news and reporting from Al Jazeera English.",
+    "rss_url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "id": 4,
+    "name": "Deutsche Welle — English",
+    "description": "English-language international news from Germany’s global broadcaster.",
+    "rss_url": "https://rss.dw.com/rdf/rss-en-top"
+  },
+  {
+    "id": 5,
+    "name": "France 24 — English",
+    "description": "International news coverage from France 24’s English service.",
+    "rss_url": "https://www.france24.com/en/rss"
+  },
+  {
+    "id": 6,
+    "name": "Sky News — World",
+    "description": "World news and updates from Sky News.",
+    "rss_url": "https://feeds.skynews.com/feeds/rss/world.xml"
+  },
+  {
+    "id": 8,
+    "name": "ABC News Australia — Just In",
+    "description": "The latest breaking news from Australia and around the world.",
+    "rss_url": "https://www.abc.net.au/news/feed/51120/rss.xml"
+  },
+  {
+    "id": 9,
+    "name": "The New York Times — World",
+    "description": "International news and analysis from The New York Times.",
+    "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  }
+]

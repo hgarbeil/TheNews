@@ -1,0 +1,40 @@
+.navbar {
+  background-color: #5fafaf ;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .title-block h2 {
+  color: yellow ;
+  font-size: 2rem ;
+  font-style: italic ;
+}
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: block ;
+  gap: 10px ;
+}
+
+.navbar-links {
+
+  gap: 2rem;
+}
+
+.nav-link {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-link:visited {
+  color: darkgoldenrod;
+}
