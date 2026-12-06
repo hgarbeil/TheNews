@@ -1,4 +1,4 @@
 .news-card h5 {
-    visibility: hidden;
+    display: none ;
     height: 0px ;
 }
