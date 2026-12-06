@@ -1,15 +1,16 @@
 import Home from '../pages/Home'
-
+import '../css/newsFeedCard.css'
 function NewsFeedCard ({feed, clickFcn}){
 
     
 
 
     return (
-        <div className="news-card"  onClick={clickFcn} value="{feed.url}">
+        <div className="news-card"  >
             <div ><h2>{feed.name}</h2></div>
             <p>{feed.description}</p>
             <h5>{feed.rss_url}</h5>
+            <button className="feed-button" onClick={clickFcn} value="{feed.url}">Get Feeds</button>
         </div>
     )
 }

@@ -73,12 +73,13 @@ function Home () {
         if (clickedItem) {
             clickedItem.classList.remove("selected") ;
         }
-        const myURL = event.target.children[2].innerText ;
+        const myParent = event.target.parentElement ;
+        const myURL = myParent.children[2].innerHTML ;
         // const myURL = event.target.value ;
         setFeedURL(myURL) ;
         loadFeedItems (myURL) ;
-        event.target.classList.add("selected") ;
-        setClickedItem (event.target) ;
+        myParent.classList.add("selected") ;
+        setClickedItem (myParent) ;
         console.log (myURL) ;
         
         
