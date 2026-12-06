@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Science Magazine — Latest News",
+    "description": "News and reporting from Science, covering research and developments across scientific fields.",
+    "rss_url": "https://www.science.org/rss/news_current.xml"
+  },
+  {
+    "name": "Nature — Biological Sciences",
+    "description": "Nature Portfolio content tagged with biological sciences.",
+    "rss_url": "https://www.nature.com/subjects/biological-sciences.rss"
+  },
+  {
+    "name": "Nature — Climate Change",
+    "description": "New content from the Nature Climate Change journal.",
+    "rss_url": "http://feeds.nature.com/nclimate/rss/current"
+  },
+  {
+    "name": "Scientific American — Global",
+    "description": "General science and technology news and features from Scientific American.",
+    "rss_url": "http://rss.sciam.com/ScientificAmerican-Global"
+  },
+  {
+    "name": "BBC News — Science & Environment",
+    "description": "Science and environmental news from BBC News.",
+    "rss_url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+  },
+  {
+    "name": "The New York Times — Science",
+    "description": "Science reporting from The New York Times.",
+    "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml"
+  },
+  {
+    "name": "The New York Times — Climate",
+    "description": "Climate reporting from The New York Times.",
+    "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml"
+  },
+  {
+"name": "NASA",
+"description": "Official NASA news, including astronomy, astrophysics, planetary science, and space missions.",
+"rss_url": "https://www.nasa.gov/feed/"
+},
+{
+"name": "NASA Image of the Day",
+"description": "Daily NASA imagery, often featuring planets, moons, spacecraft, or astronomical objects.",
+"rss_url": "https://www.nasa.gov/feeds/iotd-feed/"
+},
+{
+"name": "The Planetary Society",
+"description": "Articles about planetary exploration, planetary defense, and the search for life beyond Earth.",
+"rss_url": "https://www.planetary.org/rss/articles"
+},
+{
+"name": "Universe Today",
+"description": "Astronomy and space-science news, including discoveries, planets, and missions.",
+"rss_url": "https://www.universetoday.com/feed/"
+},
+{
+"name": "Phys.org — Astronomy",
+"description": "Research news on astronomy, astrophysics, cosmology, and space.",
+"rss_url": "https://phys.org/rss-feed/astronomy/"
+},
+{
+"name": "Sky & Telescope",
+"description": "Astronomy news, observing updates, and coverage of celestial events.",
+"rss_url": "https://skyandtelescope.org/astronomy-news/feed/"
+},
+{
+"name": "Sky Tonight",
+"description": "Sky Tonight is an astronomy app with a night-sky map, celestial-event calendar, and observing information. I couldn't identify an official RSS feed for it; this is the app's information page, not an RSS URL.",
+"rss_url": "https://vitotechnology.com/apps/sky-tonight"
+}
+]
