@@ -25,7 +25,9 @@
 }
 
 .nav-link {
-  font-size: 1rem;
+  font-size: 1.4rem;
+  font-style: italic ;
+  font-family: cursive ;
   padding: 0.5rem 1rem;
   border-radius: 4px;
   transition: background-color 0.2s;
@@ -36,5 +38,5 @@
 }
 
 .nav-link:visited {
-  color: darkgoldenrod;
+  color: blue;
 }
