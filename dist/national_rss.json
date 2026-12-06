@@ -1,0 +1,57 @@
+[
+  {
+    "name": "NPR — News",
+    "description": "U.S. national and world news from NPR.",
+    "rss_url": "https://feeds.npr.org/1001/rss.xml"
+  },
+  {
+    "name": "CBS News — Top Stories",
+    "description": "Top U.S. and international headlines from CBS News.",
+    "rss_url": "https://www.cbsnews.com/latest/rss/main"
+  },
+  {
+    "name": "The New York Times — Home Page",
+    "description": "U.S. and world headlines from The New York Times.",
+    "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+  },
+  {
+    "name": "Associated Press — Top Stories",
+    "description": "Top news from the Associated Press, delivered through its Flipboard feed.",
+    "rss_url": "https://flipboard.com/@AssociatedPress.rss"
+  },
+  {
+    "name": "CBC — Canada News",
+    "description": "Canadian national news from CBC.",
+    "rss_url": "https://www.cbc.ca/webfeed/rss/rss-canada"
+  },
+  {
+    "name": "CBC — Top Stories",
+    "description": "Top national and international headlines from CBC.",
+    "rss_url": "https://www.cbc.ca/webfeed/rss/rss-topstories"
+  },
+  {
+    "name": "Global News — Canada",
+    "description": "Canadian national news from Global News.",
+    "rss_url": "https://globalnews.ca/canada/feed/"
+  },
+  {
+    "name": "CTV News — Canada",
+    "description": "Canadian news from CTV News.",
+    "rss_url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml"
+  },
+  {
+    "name": "Global News — All Stories",
+    "description": "National, local, and international headlines from Global News Canada.",
+    "rss_url": "https://globalnews.ca/feed/"
+  },
+  {
+    "name": "Mexico News Daily",
+    "description": "English-language reporting on Mexico’s politics, economy, business, and current affairs.",
+    "rss_url": "https://mexiconewsdaily.com/feed/"
+  },
+  {
+    "name": "Excélsior",
+    "description": "Spanish-language news from Mexico, including national headlines.",
+    "rss_url": "https://www.excelsior.com.mx/rss.xml"
+  }
+]
