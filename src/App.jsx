@@ -9,7 +9,7 @@ function App() {
     <BrowserRouter>
     <Navbar />
     <Routes>
-     <Route path='/:fname' element={<Home />} />
+     <Route path='TheNews/:fname' element={<Home />} />
     </Routes>
     </BrowserRouter>
     
