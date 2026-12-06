@@ -1,11 +1,11 @@
 {
-  "homepage" : "https://hgarbeil/github.io/TheNews",
+  "homepage" : "https://hgarbeil.github.io/TheNews",
   "name": "thenews",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "predeploy" : "npm run build -d dist",
+    "predeploy" : "npm run build",
     "deploy" : "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
