@@ -12,9 +12,9 @@ export const getJSON = async (JSONFile) => {
 
 export const getFeedItems = async (rssURL) => {
     const proxyUrl = 'https://cors-anywhere.herokuapp.com/';
-    const proxyUrl1 = 'https://corsproxy.io/' ;
+    const proxyUrl1 = 'https://proxy.cors.dev/' ;
     const targetUrl = rssURL ;
-    let fetchUrl =`${proxyUrl}${targetUrl}` ;
+    let fetchUrl =`${proxyUrl1}${targetUrl}` ;
     //fetchUrl = `${proxyUrl1}`+encodeURIComponent(`${targetUrl}`);
 
 

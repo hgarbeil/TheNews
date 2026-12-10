@@ -13,7 +13,8 @@ function Navbar () {
                 <NavLink to="/TheNews/national_rss.json" className="nav-link">National</NavLink>
                 <NavLink to="/TheNews/science_rss.json" className="nav-link">Science</NavLink>
                 <NavLink to="/TheNews/books_rss.json" className="nav-link">Books</NavLink>
-               
+                <NavLink to="/TheNews/Weather" className="nav-link">Weather</NavLink>
+                
             </div>
         </nav>
 
