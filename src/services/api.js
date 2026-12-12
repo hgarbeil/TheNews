@@ -1,6 +1,22 @@
+const photo_key = 'k7jHnZe44uncpQ1QRXcGtO9q35J0Xiv7v7nJw3g3twk' ;
+const secret_key = 'ptxvmBxFBo9HLREZxXySbMzV20xG3YsiEyKHfUZh9xE' ;
+
+export const getPhoto = async () =>{
+    const headers = {
+        Authorization: `Client-ID ${photo_key}`,
+    };
+    const usURL = `https://api.unsplash.com/photos/random?query=Hawaii` ;
+    try {
+        const response = await fetch(usURL,{headers}) ;
+        return await response.json();  
+    } catch (error) {
+        console.log(error) ;
+    }
+
+} ;
 
 export const getJSON = async (JSONFile) => {
-
+            
     try {
         const response = await fetch(JSONFile) ;
         return await response.json();  
@@ -8,7 +24,7 @@ export const getJSON = async (JSONFile) => {
         console.log(error) ;
     }
                
-}
+} ;
 
 export const getFeedItems = async (rssURL) => {
     const proxyUrl = 'https://cors-anywhere.herokuapp.com/';

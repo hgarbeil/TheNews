@@ -1,18 +1,33 @@
 .navbar {
-  background-color: #5fafaf ;
+  
+  box-shadow : 0 4px 8px black ;
   padding: 1rem 2rem;
+  margin: 0px 0px 10px 0px ; ;
   display: flex;
   justify-content: space-between;
   align-items: center;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: absolute ;
+  top: 0px ;
+  height:240px ;
 }
 
+
+
 .navbar .title-block h2 {
-  color: yellow ;
   font-size: 2rem ;
   font-style: italic ;
+  display: inline-block ;
+  margin-right: 1rem ;
 }
-.navbar-brand {
+
+.navbar-burger {
+  width: 32px ;
+  height: 32px ;
+  display: none ;
+}
+
+.navbar-select {
   font-size: 1.5rem;
   font-weight: bold;
   display: block ;
@@ -40,4 +55,25 @@
 
 .nav-link:visited {
   color: blue;
+}
+
+@media (max-width: 800px){
+    .navbar-burger {
+      display: unset ;
+      transition: transform 5300ms ease-in; 
+      transition-behavior: allow-discrete;
+    }
+
+    .navbar-select {
+      display: none ;
+      transition: transform 5300ms ease-out;
+      transition-behavior: allow-discrete;
+    }
+    
+    .title-block {
+      display: flex ;
+      justify-content: space-between;
+      align-items: center;
+      width: 85% ;
+    }
 }

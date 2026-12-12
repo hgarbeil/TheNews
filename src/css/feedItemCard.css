@@ -1,16 +1,18 @@
 .item-card{
-    background-color: blanchedalmond ;
-    color: darkcyan;
+    background-color:var(--card-bg) ;
+    color: #eee ;
     padding: 0.8rem ;
     border-radius: 5px ;
     border-style: solid ;
+    border-color: var(--accent) ;
     box-shadow: 0px 4px 8px black;
 
 }
 
 .item-card a {
-    color: #388 ;
-    font-size: 1.2rem ;
+    color: #333;
+    font-size: 1.8rem ;
+    font-family: cursive, sans-serif ;
     
    
 

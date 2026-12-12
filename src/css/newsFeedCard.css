@@ -1,4 +1,30 @@
+.news-card {
+    background-color: var(--bg);
+    margin-bottom: 5px;
+    border-radius: 15px ;
+    border-color: var(--accent);
+    border-style: solid ;
+    padding: 8px ;
+    display: flex ;
+    flex-direction: column;
+    justify-content: space-evenly ;
+    gap: .4rem  ;
+    align-items: center ;
+}
+
+.news-card h2 {
+    color: darkslategray ;
+    
+    
+}
 .news-card h5 {
     display: none ;
     height: 0px ;
+}
+
+.feed-button {
+    font-size: 1.2rem ;
+    width: 50% ;
+    border-radius: .4rem ;
+    
 }
