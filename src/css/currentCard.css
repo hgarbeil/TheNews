@@ -1,0 +1,39 @@
+.current-card {
+    width: 40% ;
+    height: 90% ;
+    align-self: center ;
+    background-color: var(--card-bg);
+    border-color: var(--accent-border) ;
+    border-style: solid ;
+    border-radius : 15px ;
+    padding : .5rem ;
+
+}
+
+.top-block {
+    display: flex ;
+    justify-content: space-between ;
+    align-items: center ;
+
+}
+
+.temp-right{
+    display: flex ;
+    flex-direction: column ;
+    justify-content: center ;
+}
+.temp-right img {
+    height: 64px ;
+}
+
+.bottom-block {
+    display: flex ;
+    justify-content: space-between ;
+    margin-top: 20px ;
+}
+
+.bottom-children {
+
+    width: 45% ;
+}
+

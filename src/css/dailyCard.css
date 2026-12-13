@@ -1,0 +1,8 @@
+.daily-card{
+    border-style: solid ;
+    border-radius: 1.2rem ;
+    background-color: var(--card-bg);
+    border-color: var(--accent-border) ;
+    padding: 1.2rem ;
+    min-width:200px ;
+}
