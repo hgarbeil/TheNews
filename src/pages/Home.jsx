@@ -96,7 +96,7 @@ function Home () {
                 ))}
             </div>
             <div className="right-col">
-                {!myFeedItems && <div>No Articles Found</div>}
+                {!myFeedItems && <div className="no-articles">No Articles Found</div>}
                 {myFeedItems &&  (myFeedItems.map((myFeedItem,index) => (
                     <FeedItemCard feedItem={myFeedItem} key={index} />)))} 
             </div>

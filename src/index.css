@@ -6,7 +6,7 @@
   --card-bg: #4ecdc4;
   --card-accent: #C04ABC ;
   --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-bg: rgba(170, 59, 255, 100);
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
   --shadow:
@@ -36,4 +36,5 @@ body {
   padding: 0px ;
   font-family: 'Montserrat', sans-serif ;
   color: var(--text);
+  box-sizing: border-box;
 }

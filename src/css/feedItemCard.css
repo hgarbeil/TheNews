@@ -11,8 +11,10 @@
 
 .item-card a {
     color: #333;
-    font-size: 1.8rem ;
-    font-family: cursive, sans-serif ;
+    font-size: 1.2rem ;
+    font-style: normal ;
+    font-family: 'Montserrat', sans-serif ;
+    text-decoration: none;
     
    
 
@@ -20,6 +22,7 @@
 
 .item-card .feeditem-date {
     text-align: left ;
+    font-style: italic;
     position: relative ;
     left: 15px ;
     margin-top : .5rem ;

@@ -4,10 +4,11 @@
     display: flex ;
     padding-top: 8px ;
     justify-content: space-around;
-    background-color: var(--accent-bg);
-    position: absolute ;
-    top: 240px ;
-
+    background-color: var(--text);
+    position: relative ;
+    top: 120px ;
+    overflow: hidden ;
+    z-index: 0 ;
 
 }
 
@@ -23,7 +24,9 @@
     
 }
 
-
+.no-articles {
+    color: lightgrey ;
+}
 
 .selected {
     background-color: darkcyan ;

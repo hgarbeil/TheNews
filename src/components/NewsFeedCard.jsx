@@ -8,7 +8,7 @@ function NewsFeedCard ({feed, clickFcn}){
     return (
         <div className="news-card"  >
             <div ><h2>{feed.name}</h2></div>
-            <p>{feed.description}</p>
+            <div className='feed-desc'>{feed.description}</div>
             <h5>{feed.rss_url}</h5>
             <button className="feed-button" onClick={clickFcn} value="{feed.url}">Get Items</button>
         </div>

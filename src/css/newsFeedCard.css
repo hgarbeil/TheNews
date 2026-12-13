@@ -17,14 +17,25 @@
     
     
 }
+.news-card .feed-desc{
+    font-size: .9rem ;
+}
 .news-card h5 {
     display: none ;
     height: 0px ;
 }
 
 .feed-button {
-    font-size: 1.2rem ;
+    font-size: 1rem ;
     width: 50% ;
     border-radius: .4rem ;
     
+}
+
+@media (max-width:800px) {
+
+    .news-card .feed-desc {    
+        display: none ;
+
+    }
 }
