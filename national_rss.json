@@ -14,17 +14,7 @@
     "description": "Top news from the Associated Press, delivered through its Flipboard feed.",
     "rss_url": "https://flipboard.com/@AssociatedPress.rss"
   },
-  {
-    "name": "CBC — Canada News",
-    "description": "Canadian national news from CBC.",
-    "rss_url": "https://www.cbc.ca/webfeed/rss/rss-canada"
-  },
-  {
-    "name": "CBC — Top Stories",
-    "description": "Top national and international headlines from CBC.",
-    "rss_url": "https://www.cbc.ca/webfeed/rss/rss-topstories"
-  },
-  {
+ {
     "name": "Global News — Canada",
     "description": "Canadian national news from Global News.",
     "rss_url": "https://globalnews.ca/canada/feed/"

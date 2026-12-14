@@ -5,11 +5,6 @@
     "rss_url": "https://www.science.org/rss/news_current.xml"
   },
   {
-    "name": "Nature — Biological Sciences",
-    "description": "Nature Portfolio content tagged with biological sciences.",
-    "rss_url": "https://www.nature.com/subjects/biological-sciences.rss"
-  },
-  {
     "name": "Nature — Climate Change",
     "description": "New content from the Nature Climate Change journal.",
     "rss_url": "http://feeds.nature.com/nclimate/rss/current"
@@ -18,11 +13,6 @@
     "name": "Scientific American — Global",
     "description": "General science and technology news and features from Scientific American.",
     "rss_url": "http://rss.sciam.com/ScientificAmerican-Global"
-  },
-  {
-    "name": "BBC News — Science & Environment",
-    "description": "Science and environmental news from BBC News.",
-    "rss_url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
   },
   {
     "name": "The New York Times — Science",
