@@ -1,19 +1,21 @@
 import {useState, useEffect} from 'react' ;
-import { getWeather, getWCodes } from '../services/weather_api';
+import { getWeather, getWCodes, getLatLong } from '../services/weather_api';
 import {getPhoto} from '../services/api' ;
 import DailyWeatherCard from '../components/DailyWeatherCard' ;
 import CurrentWeatherCard from '../components/CurrentWeatherCard' ; 
 import '../css/weather.css'
 
 function Weather () {
-    const latitude = 23.0 ;
-    const longitude = -157. ;
+    var latitude = 23.0 ;
+    var longitude = -157. ;
 
     const [weatherJSON, setWeather] = useState(null) ;
     const [loading, setLoading] = useState (true) ;
     const [wcodesJSON, setWCodes] = useState(null) ;
     const [randPhoto, setPhoto] = useState(null) ;
+    const [myCoords, setCoords] = useState(null) ;
 
+    
     useEffect(()=>{
         const loadPhoto = async()=> {
             try {
@@ -26,6 +28,34 @@ function Weather () {
         }
         loadPhoto () ;
     },[]) ;
+
+    
+    useEffect(()=>{
+        function successLL (position) {
+            setCoords([position.coords.latitude,position.coords.longitude]);
+        }
+        function errorLL (error) {
+            console.log(position) ;
+            setCoords([64.8,-147.8]);
+        }
+        const coords = async () => {
+             try {
+                const position = await getLatLong(successLL,errorLL) ;
+                console.log(position) ;
+             } catch  (error){
+                console.log(error);
+             }
+
+
+        }
+        coords() ;
+    },[])
+    
+
+   
+
+
+
 
     useEffect(()=>{
 
@@ -48,7 +78,8 @@ function Weather () {
             
             const loadWeather = async ()=>{
                 try {
-                const myWeather = await getWeather (latitude, longitude) ;
+                
+                const myWeather = await getWeather (myCoords[0], myCoords[1]) ;
                 console.log(myWeather) ; 
                 setWeather(myWeather) ;
                 } catch (error) {
@@ -58,7 +89,7 @@ function Weather () {
                 }
             };
             loadWeather() ;
-    },[]) ;
+    },[myCoords]) ;
            
             
     return (
