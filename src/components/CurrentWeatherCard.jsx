@@ -11,12 +11,10 @@ function CurrentWeatherCard ({wcodes, weather}){
     return (
         <div className="current-card">
             <div className='top-block'>
-                <div className="temp-left">
-                    <h2>Currently : </h2>
-                    <h2>{Math.round(mycurrent.temperature_2m)} °F</h2>
-                </div>
+                <div className='temp'>{Math.round(mycurrent.temperature_2m)} °F</div>
+                
                 <div className="temp-right">
-                    <img src={imageSrc} alt="weather image" />
+                    <div className='icon'><img src={imageSrc} alt="weather image" /></div>
                     <div>{description}</div>
                 </div>
             </div>   

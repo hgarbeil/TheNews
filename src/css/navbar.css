@@ -1,7 +1,9 @@
 .navbar {
   
   box-shadow : 0 4px 8px black ;
-  background-color: var(--card-bg) ;
+  background-color: var(--accent-bg) ;
+  background-image: linear-gradient(to bottom, darkslategray, var(--bg)) ;
+  color: var(--text) ;
   padding: 0rem 0rem 0rem 1rem;
   margin: 0px ; ;
   display: flex;
@@ -18,7 +20,7 @@
 
 
 .navbar .title-block h2 {
-  font-size: 2rem ;
+  font-size: 2em ;
   font-style: italic ;
   display: inline-block ;
   margin-right: 1rem ;
@@ -26,7 +28,7 @@
 
 
 .navbar-select {
-  font-size: 1.2rem;
+  font-size: 1.2em;
   font-weight: bold;
   display: block ;
   gap: 10px ;
@@ -38,13 +40,13 @@
 }
 
 .nav-link {
-  font-size: 1.1rem;
+  font-size: 1.1em;
   font-style: italic ;
   padding: 0.5rem 1rem;
   border-radius: 4px;
   transition: background-color 0.2s;
   text-decoration: none;
-  color: blue ;
+  color: var(--text)
 }
 
 .nav-link:hover {
@@ -52,7 +54,7 @@
 }
 
 .nav-link:visited {
-  color: blueviolet;
+  color: var(--text);
 }
 
 .hamburger {

@@ -1,6 +1,7 @@
 import {useState, useEffect} from 'react' ;
 import { getWeather, getWCodes, getLatLong } from '../services/weather_api';
 import {getPhoto} from '../services/api' ;
+import SplashImage from '../components/SplashImage' ;
 import DailyWeatherCard from '../components/DailyWeatherCard' ;
 import CurrentWeatherCard from '../components/CurrentWeatherCard' ; 
 import '../css/weather.css'
@@ -99,7 +100,7 @@ function Weather () {
             <div className="weather-card">
             <div className="top-row">
                 <CurrentWeatherCard weather={weatherJSON} wcodes={wcodesJSON} />
-                {randPhoto && <div className='image'><img src={randPhoto} alt="photo"/></div>}
+                {randPhoto && <SplashImage randomPhoto={randPhoto}/>}
             </div>
             <div className="daily-row">
             {weatherJSON.daily.time.map ((mytime, index) => (

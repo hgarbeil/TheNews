@@ -1,11 +1,11 @@
 :root {
-  --text:#2d3047;
+  --text:#f7f7f5;
   --text-h: #08060d;
-  --bg: #ffdbb5;
+  --bg: #1f2d2a;
   --border: #2d3047 ;
-  --card-bg: #4ecdc4;
+  --card-bg: #5B5D6B;
   --card-accent: #C04ABC ;
-  --accent: #aa3bff;
+  --accent: #ff781F;
   --accent-bg: rgba(170, 59, 255, 100);
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
@@ -37,4 +37,10 @@ body {
   font-family: 'Montserrat', sans-serif ;
   color: var(--text);
   box-sizing: border-box;
+}
+
+@media (max-width: 800px){
+  body{
+    font-size : .9rem ;
+  }
 }
