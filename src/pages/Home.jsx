@@ -33,7 +33,7 @@ function Home () {
         
         const getNewFeeds = async ()=>{
             try {
-            const newFeeds = await getJSON (fname) ;
+            const newFeeds = await getJSON (fname+".json") ;
             console.log(newFeeds) ; 
             setFeedList(newFeeds) ;
             setFeedItems(null) ;

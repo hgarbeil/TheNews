@@ -10,7 +10,7 @@ function App() {
     <BrowserRouter>
     <Navbar />
     <Routes>
-     <Route path='TheNews/:fname' element={<Home />} />
+     <Route path='/TheNews/:fname' element={<Home />} />
      <Route path='/TheNews/Weather' element={<Weather />} />
     </Routes>
     </BrowserRouter>

@@ -25,10 +25,10 @@ function Navbar () {
                 </div>
             </div>
             <div className={`navbar-select ${hamburgerIsOpen ? 'open' : ""}` } >
-                <NavLink to="/TheNews/international_rss.json" className="nav-link" onClick={closeBurger}>International</NavLink>
-                <NavLink to="/TheNews/national_rss.json" className="nav-link" onClick={closeBurger}>National</NavLink>
-                <NavLink to="/TheNews/science_rss.json" className="nav-link" onClick={closeBurger}>Science</NavLink>
-                <NavLink to="/TheNews/books_rss.json" className="nav-link" onClick={closeBurger}>Books</NavLink>
+                <NavLink to="/TheNews/international_rss" className="nav-link" onClick={closeBurger}>International</NavLink>
+                <NavLink to="/TheNews/national_rss" className="nav-link" onClick={closeBurger}>National</NavLink>
+                <NavLink to="/TheNews/science_rss" className="nav-link" onClick={closeBurger}>Science</NavLink>
+                <NavLink to="/TheNews/books_rss" className="nav-link" onClick={closeBurger}>Books</NavLink>
                 <NavLink to="/TheNews/Weather" className="nav-link" onClick={closeBurger}>Weather</NavLink>
                 
             </div>
